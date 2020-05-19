@@ -9,7 +9,28 @@ The problem identified in this module is writer's block, which could prevent one
 The aim of this project was to design a random melody generator which could help assist a user that is experiencing writer's block. However, some believe that writer's block is “all in your head” and some believe that it is a ‘genuine disorder’. Regardless of belief, we can all agree that writer's block can be difficult to overcome. 
 
 ## Background of Algorithmic Composition
-Algorithmic composition allows you to create a system, set of rules or a function that then creates music for you. One of the first examples of algorithmic composition was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This was a dice game where the numbers on the dice would determine which instrumentation and music parts were going to be used. This game would fall under the category of probabilistic methods styled algorithmic composition. There are many other styles of algorithmic composition and these could be categorised into the following, grammatical representations, neural networks, rule-based systems, mathematical models, evolutionary algorithms and AI-based models. The design of the MelodyWizard would fall under the category of mathematical models. (Vico and Fernandez, 2013)
+Algorithmic composition allows you to create a system, set of rules or a function that then creates music for you. There are many different methodologies that exist in computer-assisted algorithmic composition and these could be categorised into the following; 
+* Stochastic - Stochastic approaches are usually the simplest form of algorithmic composition and involve randomness, this can be as simple as generating a random series of notes. One of the first examples of a stochastic method was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This is a dice game where the numbers on the dice would determine which instrumentation and music parts were going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
+* Rule-based
+* AI 
+
+ 
+ This game would fall under the category of a stochastic style of algorithmic composition. 
+
+
+
+There are more modern examples, as well, of algorithmic composition without the use of the computer. John Cage, for example, like Mozart, utilized randomness in many of his compositions, such as in Reunion, performed by playing chess on a photo-receptor equipped chessboard: "The players' moves trigger sounds, and thus the piece is different each time it is perfomed" (Alpern, 1995). Cage also delegated the compositional process to natural phenomena, as in his Atlas Eclipticalis (1961), which was composed by laying score paper on top of astronomical charts and placing notes simply where the stars occurred, again delegating the compositional process to indeterminacy (Schwartz, 1993).
+
+* Grammatical representations, 
+* Neural network approaches are often 
+* Rule-based systems relate to a series of tests, or rules, which a program then progresses 
+
+through which the program progresses. These steps are usually constructed in such a way that the product of the steps leads to the next new step" (Burns, 1997)
+* Mathematical models, 
+* Evolutionary algorithms
+* AI-based models. 
+
+The design of the MelodyWizard would fall under the category of mathematical models. 
 
 ## What does the patch do?
 This Wizard allows a user to make alterations to the metronome, dynamics, and the duration of notes. In the Bm patch, the metronome triggers a random number generator at a user-determined interval. This random number generation has a range of 0-26 and is used as the input for a look-up table. Values in the table correspond to a B minor scale. When using this patch it is possible to use any scale by inserting the correct MIDI values in the array table.
