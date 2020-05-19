@@ -9,9 +9,14 @@ The problem identified in this module is writer's block, which could prevent one
 The aim of this project was to design a random melody generator which could help assist a user that is experiencing writer's block. However, some believe that writer's block is “all in your head” and some believe that it is a ‘genuine disorder’. Regardless of belief, we can all agree that writer's block can be difficult to overcome. 
 
 ## Background of Algorithmic Composition
-Algorithmic composition allows you to create a system, set of rules or a function that then creates music for you. There are many different methodologies that exist in computer-assisted algorithmic composition and these could be categorised into the following; 
-* Stochastic - Stochastic approaches are usually the simplest form of algorithmic composition and involve randomness, this can be as simple as generating a random series of notes. One of the first examples of a stochastic method was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This is a dice game where the numbers on the dice would determine which instrumentation and music parts were going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
-* Rule-based
+Algorithmic composition allows you to create a system, set of rules or a function that then creates music for you. There are many different methodologies that exist in computer-assisted algorithmic composition and these could be categorised as Stochastic, Rule-based and AI (Vico and Fernandez, 2013).
+
+The design of the MelodyWizard would fall under the category of Stochastic, this approach is usually the simplest form of algorithmic composition and involves randomness, this can be as simple as generating a random series of notes. One of the first examples of a stochastic method was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This is a dice game where the numbers on the dice would determine which instrumentation and music parts were going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
+
+## Background of Algorithmic Composition
+* Stochastic - 
+ 
+* Rule-based 
 * AI 
 
  
