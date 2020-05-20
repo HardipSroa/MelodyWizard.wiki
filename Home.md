@@ -1,6 +1,6 @@
 ## Welcome to the MelodyWizard wiki!
 
-https://github.com/HardipSroa/MelodyWizard/blob/master/Bm%20Patch.PNG
+![Image of Bm patch](https://github.com/HardipSroa/MelodyWizard/blob/master/Bm%20Patch.PNG)
 
 ## Introduction
 The problem identified in this module is writer's block, which could prevent one’s ability to compose music. A random melody generator called ‘MelodyWizard’ was designed as the solution to this problem. This wizard has been designed to assist a user by generating random melodies which provide an alternative approach to composition. 
