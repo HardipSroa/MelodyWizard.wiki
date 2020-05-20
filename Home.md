@@ -3,39 +3,24 @@
 ![](https://github.com/HardipSroa/MelodyWizard/blob/master/PureData.PNG)
 
 ## Introduction
-The problem identified in this module is writer's block, which could prevent one’s ability to compose music. A random melody generator called ‘MelodyWizard’ was designed as the solution to this problem. This wizard has been designed to assist a user by generating random melodies which provides an alternative approach to composition. 
+The problem identified in this module is writer's block, which could prevent one’s ability to compose music. A random melody generator called ‘MelodyWizard’ was designed as the solution to this problem. This wizard has been designed to assist a user by generating random melodies which provide an alternative approach to composition. 
 
 ## Aims
 The aim of this project was to design a random melody generator which could help assist a user that is experiencing writer's block. However, some believe that writer's block is “all in your head” and some believe that it is a ‘genuine disorder’. Regardless of belief, we can all agree that writer's block can be difficult to overcome. 
 
 ## Background of Algorithmic Composition
-Algorithmic composition allows you to create a system, set of rules or a function that then creates music for you. There are many different methodologies that exist in computer-assisted algorithmic composition and these could be categorised as Stochastic, Rule-based and AI (Vico and Fernandez, 2013).
+Algorithmic composition allows you to create a system, set of rules or a function that then creates music for you. One of the first examples of an algorithmic composition was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This is a dice game where the numbers on the dice would determine which instrumentation and music parts were going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
 
-The design of the MelodyWizard would fall under the category of Stochastic, this approach is usually the simplest form of algorithmic composition and involves randomness, this can be as simple as generating a random series of notes. One of the first examples of a stochastic method was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This is a dice game where the numbers on the dice would determine which instrumentation and music parts were going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
+There are many different approaches that can be used in computer-assisted algorithmic composition and these could be categorised as; Stochastic, Rule-based and Artificial neural networks (Maurer, 1999).  
 
-## Background of Algorithmic Composition
-* Stochastic - 
- 
-* Rule-based 
-* AI 
+* Stochastic approach is usually considered to be the simplest form of algorithmic composition and involves randomness, this can be as simple as generating a random series of notes. The design of MelodyWizard and “Musikalisches Würfelspiel” would both fall under the category of a stochastic approach. A more recent example of a stochastic approach would be the work of Manaris and Brown (2014) who designed an improviser, using a stochastic model trained with user input to generated melodies.  
 
- 
- This game would fall under the category of a stochastic style of algorithmic composition. 
+* Rule-based approach could be explained as a series of tests or rules, which progresses within a program. These steps are usually constructed in a way that the product of the steps leads to the next step. An example of a rule-based approach is a programme called Pipilan. This program begins with the user entering a simple melodic sequence, this is then interpreted with a set of rules automatically to produce instrumentals and synthesiser parts (McLean and Dean, 2018).
+
+* Artificial neural networks 
 
 
 
-There are more modern examples, as well, of algorithmic composition without the use of the computer. John Cage, for example, like Mozart, utilized randomness in many of his compositions, such as in Reunion, performed by playing chess on a photo-receptor equipped chessboard: "The players' moves trigger sounds, and thus the piece is different each time it is perfomed" (Alpern, 1995). Cage also delegated the compositional process to natural phenomena, as in his Atlas Eclipticalis (1961), which was composed by laying score paper on top of astronomical charts and placing notes simply where the stars occurred, again delegating the compositional process to indeterminacy (Schwartz, 1993).
-
-* Grammatical representations, 
-* Neural network approaches are often 
-* Rule-based systems relate to a series of tests, or rules, which a program then progresses 
-
-through which the program progresses. These steps are usually constructed in such a way that the product of the steps leads to the next new step" (Burns, 1997)
-* Mathematical models, 
-* Evolutionary algorithms
-* AI-based models. 
-
-The design of the MelodyWizard would fall under the category of mathematical models. 
 
 ## What does the patch do?
 This Wizard allows a user to make alterations to the metronome, dynamics, and the duration of notes. In the Bm patch, the metronome triggers a random number generator at a user-determined interval. This random number generation has a range of 0-26 and is used as the input for a look-up table. Values in the table correspond to a B minor scale. When using this patch it is possible to use any scale by inserting the correct MIDI values in the array table.
@@ -49,12 +34,23 @@ Due to the limited amount of research surrounding writer's block, it is difficul
 What was set out from the start of the project was achieved, and there is an option for the user to use the design for a creative purpose or assist with writer's block. Some hold the view that algorithmic composition is not capable of attaining true creativity. It has been suggested by Kugel (1990), that musical creativity is not effectively computable, thus preventing computer systems from completely imitating human composers. However, it is open to debate as Kugel’s view remains to be an unambiguous definition of creativity.  
 
 ## Future Work
-It is important to understand that there is still an unlimited amount of alteration which could be made to MelodyWizard. For example, musical structure, timbre, expression and having the ability to record.
+It is important to understand that there is still an unlimited amount of alteration which could be made to MelodyWizard. For example, musical structure, timbre, expression, repetition, variation, syncopation and effects. 
 
 ## References 
-Vico, F. and Fernandez, J., 2013. AI Methods in Algorithmic Composition: A Comprehensive Survey. Journal of Artificial Intelligence Research, 48, pp.513-582.
-
 Berkowitz, A., 2010. The Improvising Mind. Oxford: Oxford University Press, p.65.
 
+Bozhanov, B., n.d. Computoser - Rule-Based, Probability-Driven Algorithmic Music Composition. [online] https://www.academia.edu/. Available at: <https://www.academia.edu/9696759/Computoser_-_rule-based_probability-driven_algorithmic_music_composition> [Accessed 20 May 2020].
+
 Kugel, P. (1990). Myhill’s Thesis: There’s more than computing in musical thinking. Computer Music Journal, 14(3), 12–25. 
+
+Manaris, B. and Brown, A., 2014. Making Music With Computers. Boca Raton: Taylor & Francis Group.
+
+Matthews, C., 2013. Augmented Gamelan | Pipilan. [online] Ardisson.net. Available at: <http://ardisson.net/gamelan/pipilan/> [Accessed 20 May 2020].
+
+Maurer, J., 1999. The History Of Algorithmic Composition. [online] Ccrma.stanford.edu. Available at: <https://ccrma.stanford.edu/~blackrse/algorithm.html#references> [Accessed 19 May 2020].
+
+McLean, A. and Dean, R., 2018. The Oxford Handbook Of Algorithmic Music. Oxford: Oxford university press, pp.15 of 26.
+
+Vico, F. and Fernandez, J., 2013. AI Methods in Algorithmic Composition: A Comprehensive Survey. Journal of Artificial Intelligence Research, 48, pp.513-582.
+
 
