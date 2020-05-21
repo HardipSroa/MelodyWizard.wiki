@@ -35,7 +35,7 @@ Due to the limited amount of research surrounding writer's block, it is difficul
 What was set out from the start of the project was achieved, and there is an option for the user to use the design for a creative purpose or assist with writer's block. Some hold the view that algorithmic composition is not capable of attaining true creativity. It has been suggested by Kugel (1990), that musical creativity is not effectively computable, thus preventing computer systems from completely imitating human composers. However, it is open to debate as Kugel’s view remains to be an unambiguous definition of creativity.  
 
 ## Future Work
-It is important to understand that there are still alterations which can be made to MelodyWizard, furthering its functionality and providing more musical characteristics. For example, adding musical structure, timbre, expression, repetition, variation, syncopation and effects. 
+It is important to understand that there are still further developments which can be put in place for the MelodyWizard. For example, adding musical structure, timbre, expression, repetition, variation, syncopation and effects. 
 
 ## References 
 Berkowitz, A., 2010. The Improvising Mind. Oxford: Oxford University Press, p.65.
