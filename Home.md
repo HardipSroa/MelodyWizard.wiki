@@ -21,6 +21,7 @@ There are many different approaches that can be used in computer-assisted algori
 
 * Grammatical approach can be defined as a set of rules that are used to expand high-level symbols into more detailed sequences of symbols, representing elements of formal languages. A grammatical approach is often used to represent systems with a hierarchical structure, which is reflected in the recursive application of the rules. An example of a grammatical approach is the work of Hamanaka et al (2008) in which they use the generative theory of tonal music to create a melody between a melody, with a systematic order, according to certain numerical measures (Vico and Fernandez, 2013).
 
+It is important to state that categorising algorithmic compositional approaches are difficult as these approaches are sometimes hybridised.
 ## What does the patch do?
 This Wizard allows a user to make alterations to the metronome, dynamics, and the duration of notes. In the Bm patch, the metronome triggers a random number generator at a user-determined interval. This random number generation has a range of 0-26 and is used as the input for a look-up table. Values in the table correspond to a B minor scale. When using this patch it is possible to use any scale by inserting the correct MIDI values in the array table.
 
