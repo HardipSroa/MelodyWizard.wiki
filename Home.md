@@ -5,6 +5,9 @@
 ## Introduction
 The background to the computer science problem that has been addressed in this module is writer's block. During musical composition, it is possible for a composer to experience writer's block. This can make it difficult for a composer to write music and for this reason, MelodyWizard was designed. This Wizard was designed to help assist a user by generating random melody patterns which can provide an alternative approach to composition. 
 
+## Identification of the problem 
+This Wizard allows a user to make alterations to the metronome, dynamics, and the duration of notes. In the Bm patch, for example, the metronome triggers a random number generator at a user-determined interval. This random number generation has a range of 0-26 and is used as the input for a look-up table. Values in the table correspond to a B minor scale. When using this patch it is possible to use any scale by inserting the correct MIDI values in the array table. 
+
 ## Aims
 The aim of this project was to design a random melody generator which could help assist a user that is experiencing writer's block. However, some believe that writer's block is “all in your head” and some believe that it is a ‘genuine disorder’. Regardless of belief, it can be agreed that writer's block can be difficult to overcome. 
 
@@ -23,16 +26,16 @@ There are many different approaches that can be used in computer-assisted algori
 
 It is important to state that categorising algorithmic compositional approaches are difficult as these approaches are sometimes hybridised.
 
-## Identification of the problem 
-This Wizard allows a user to make alterations to the metronome, dynamics, and the duration of notes. In the Bm patch for example, the metronome triggers a random number generator at a user-determined interval. This random number generation has a range of 0-26 and is used as the input for a look-up table. Values in the table correspond to a B minor scale. When using this patch it is possible to use any scale by inserting the correct MIDI values in the array table. 
-
 ## Why PureData?
-When designing the MelodyWizard two softwares were considered - ‘PureData’ and ‘SuperCollider’. A notable difference between these softwares is that PureData is a visual-based program and SuperCollider is visual/text-based. Upon experimenting with both softwares, the general analysis was that PureData seemed to be better suited for one as the software is based around modular synths which also caters for electronic musicians. SuperCollider is a text-based software and seems to be better suited for somebody with a computer background. Using PureData helped with the general workflow and seemed more user-friendly for somebody that has experience with modular synths. Thus, making it easier to design the MelodyWizard.
+When designing the MelodyWizard two softwares were considered - ‘PureData’ and ‘SuperCollider’. A notable difference between these softwares is that PureData is a visual-based program and SuperCollider is visual/text-based. Upon experimenting with both softwares, the general analysis was that PureData seemed to be better suited for one as the software is based around modular synths which also caters for electronic musicians. SuperCollider is a text-based software and seems to be better suited for somebody with a computer background. Using PureData helped with the general workflow and seemed more user-friendly for somebody that has experience with modular synths. Thus, making it easier to design the MelodyWizard. 
+Note: The only external library that was used in this patch is 'cyclone' to be able to use the drunk object. 
 
 ## Evaluation
 Due to the limited amount of research surrounding writer's block, it is difficult to identify whether or not this project went successfully. However, the MelodyWizard is considered to be successful as it was designed to generate random melody patterns and is able to so. 
 
 What was set out from the start of the project was achieved, and there is an option for the user to use the design for a creative purpose or assist with writer's block. Some hold the view that algorithmic composition is not capable of attaining true creativity. It has been suggested by Kugel (1990), that musical creativity is not effectively computable, thus preventing computer systems from completely imitating human composers. However, it is open to debate as Kugel’s view remains to be an unambiguous definition of creativity.  
+
+Your evaluation seems to lack detail. You may wish to expand this paragraph by perhaps discussing if the patch generated useful melodies or was the result just a series of random notes. Do you think the melodies satisfied the aim of your project by perhaps sparking new compositional ideas?
 
 ## Future Work
 It is important to understand that there are still further developments which can be put in place for the MelodyWizard. For example, adding musical structure, timbre, expression, repetition, variation, syncopation and effects. 
