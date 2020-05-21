@@ -3,17 +3,17 @@
 ![Image of Bm patch](https://github.com/HardipSroa/MelodyWizard/blob/master/Bm%20Patch.PNG)
 
 ## Introduction
-The problem identified in this module is writer's block, which could prevent one’s ability to compose music. A random melody generator called ‘MelodyWizard’ was designed as the solution to this problem. This wizard has been designed to assist a user by generating random melodies which provide an alternative approach to composition. 
+The background to the computer science problem that has been addressed in this module is writer's block. During musical composition, it is possible for a composer to experience writer's block. This can make it difficult for a composer to write music and for this reason, MelodyWizard was designed. This Wizard was designed to help assist a user by generating random melody patterns which can provide an alternative approach to composition. 
 
 ## Aims
-The aim of this project was to design a random melody generator which could help assist a user that is experiencing writer's block. However, some believe that writer's block is “all in your head” and some believe that it is a ‘genuine disorder’. Regardless of belief, we can all agree that writer's block can be difficult to overcome. 
+The aim of this project was to design a random melody generator which could help assist a user that is experiencing writer's block. However, some believe that writer's block is “all in your head” and some believe that it is a ‘genuine disorder’. Regardless of belief, it can be agreed that writer's block can be difficult to overcome. 
 
 ## Background of Algorithmic Composition
-Algorithmic composition allows you to create a system, set of rules or a function that then creates music for you. One of the first examples of an algorithmic composition was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This is a dice game where the numbers on the dice would determine which instrumentation and music parts were going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
+Algorithmic composition allows one to create a system, set of rules or a function that then creates music itself. One of the first examples of an algorithmic composition was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This is a dice game in which the numbers on the dice would determine which instrumentation and music parts are going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
 
 There are many different approaches that can be used in computer-assisted algorithmic composition, one way of categorising them could be; stochastic, rule-based, Knowledge-based systems, grammatical (Maurer, 1999).  
 
-* Stochastic approach is usually considered to be the simplest form of algorithmic composition and involves randomness, this can be as simple as generating a random series of notes. The design of MelodyWizard and “Musikalisches Würfelspiel” would both fall under the category of a stochastic approach. A more recent example of a stochastic approach would be the work of Manaris and Brown (2014) who designed an improviser, using a stochastic model trained with user input to generated melodies.  
+* Stochastic approach is usually considered to be the simplest form of algorithmic composition and involves randomness, this can be as simple as generating a random series of notes. The design of MelodyWizard and “Musikalisches Würfelspiel” would both fall under the category of a stochastic approach. A more recent example of a stochastic approach would be the work of Manaris and Brown (2014), who designed an improviser using a stochastic model trained with user input to generated melodies.  
 
 * Rule-based approach could be explained as a series of tests or rules, which progresses within a program. These steps are usually constructed in a way that the product of the steps leads to the next step. An example of a rule-based approach is a programme called Pipilan. This program begins with the user entering a simple melodic sequence, this is then interpreted with a set of rules automatically to produce instrumentals and synthesiser parts (McLean and Dean, 2018).
 
@@ -22,11 +22,12 @@ There are many different approaches that can be used in computer-assisted algori
 * Grammatical approach can be defined as a set of rules that are used to expand high-level symbols into more detailed sequences of symbols, representing elements of formal languages. A grammatical approach is often used to represent systems with a hierarchical structure, which is reflected in the recursive application of the rules. An example of a grammatical approach is the work of Hamanaka et al (2008) in which they use the generative theory of tonal music to create a melody between a melody, with a systematic order, according to certain numerical measures (Vico and Fernandez, 2013).
 
 It is important to state that categorising algorithmic compositional approaches are difficult as these approaches are sometimes hybridised.
-## What does the patch do?
-This Wizard allows a user to make alterations to the metronome, dynamics, and the duration of notes. In the Bm patch, the metronome triggers a random number generator at a user-determined interval. This random number generation has a range of 0-26 and is used as the input for a look-up table. Values in the table correspond to a B minor scale. When using this patch it is possible to use any scale by inserting the correct MIDI values in the array table.
+
+## Identification of the problem 
+This Wizard allows a user to make alterations to the metronome, dynamics, and the duration of notes. In the Bm patch for example, the metronome triggers a random number generator at a user-determined interval. This random number generation has a range of 0-26 and is used as the input for a look-up table. Values in the table correspond to a B minor scale. When using this patch it is possible to use any scale by inserting the correct MIDI values in the array table. 
 
 ## Why PureData?
-When designing the MelodyWizard two softwares were considered - ‘PureData’ and ‘SuperCollider’. A notable difference between these softwares is that PureData is a visual-based program and SuperCollider is visual/text-based. Upon experimenting with both softwares, the general analysis was that PureData seemed to be better suited for me as the software is based around modular synths which also caters for electronic musicians. SuperCollider is a text-based software and seems to be better suited for somebody with a computer background. Using PureData helped with the general workflow and seemed more user-friendly as I have experience with modular synths, making it easier to design the MelodyWizard.
+When designing the MelodyWizard two softwares were considered - ‘PureData’ and ‘SuperCollider’. A notable difference between these softwares is that PureData is a visual-based program and SuperCollider is visual/text-based. Upon experimenting with both softwares, the general analysis was that PureData seemed to be better suited for one as the software is based around modular synths which also caters for electronic musicians. SuperCollider is a text-based software and seems to be better suited for somebody with a computer background. Using PureData helped with the general workflow and seemed more user-friendly for somebody that has experience with modular synths. Thus, making it easier to design the MelodyWizard.
 
 ## Evaluation
 Due to the limited amount of research surrounding writer's block, it is difficult to identify whether or not this project went successfully. However, the MelodyWizard is considered to be successful as it was designed to generate random melody patterns and is able to so. 
@@ -34,7 +35,7 @@ Due to the limited amount of research surrounding writer's block, it is difficul
 What was set out from the start of the project was achieved, and there is an option for the user to use the design for a creative purpose or assist with writer's block. Some hold the view that algorithmic composition is not capable of attaining true creativity. It has been suggested by Kugel (1990), that musical creativity is not effectively computable, thus preventing computer systems from completely imitating human composers. However, it is open to debate as Kugel’s view remains to be an unambiguous definition of creativity.  
 
 ## Future Work
-It is important to understand that there is still an unlimited amount of alteration which could be made to MelodyWizard. For example, adding musical structure, timbre, expression, repetition, variation, syncopation and effects. 
+It is important to understand that there are still alterations which can be made to MelodyWizard, furthering its functionality and providing more musical characteristics. For example, adding musical structure, timbre, expression, repetition, variation, syncopation and effects. 
 
 ## References 
 Berkowitz, A., 2010. The Improvising Mind. Oxford: Oxford University Press, p.65.
