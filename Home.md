@@ -12,7 +12,7 @@ This Wizard allows a user to make alterations to the metronome, dynamics, and th
 The aim of this project was to design a random melody generator which could help assist a user that is experiencing writer's block. However, some believe that writer's block is “all in your head” and some believe that it is a ‘genuine disorder’. Regardless of belief, it can be agreed that writer's block can be difficult to overcome. 
 
 ## Background of Algorithmic Composition
-Algorithmic composition allows one to create a system, set of rules or a function that then creates music itself. One of the first examples of an algorithmic composition was brought forth by Mozart and was called “Musikalisches Würfelspiel”. This is a dice game in which the numbers on the dice would determine which instrumentation and music parts are going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
+Algorithmic composition allows one to create a system, set of rules or a function that then creates music itself. One of the first examples of an algorithmic composition was brought forth by Mozart and is called “Musikalisches Würfelspiel”. This is a dice game in which the numbers on the dice would determine which instrumentation and music parts are going to be used, which in turn, leaves the creative decisions in the hands of chance (Vico and Fernandez, 2013).
 
 There are many different approaches that can be used in computer-assisted algorithmic composition, one way of categorising them could be; stochastic, rule-based, Knowledge-based systems, grammatical (Maurer, 1999).  
 
